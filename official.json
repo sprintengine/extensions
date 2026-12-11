@@ -3,5 +3,42 @@
   "catalogueVersion": 1,
   "name": "Official extensions",
   "owner": "sprintengine",
-  "extensions": []
+  "extensions": [
+    {
+      "id": "sprintengine.design",
+      "source": {
+        "url": "https://github.com/sprintengine/builddog-extensions.git",
+        "ref": "main",
+        "path": "design/extension"
+      },
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "76a779b61b5e7b326fe3f0c33c36616efb876740",
+          "contentHash": "2aa4936ebd526c474f4a73ef5d43f301b189fd8bc3f7b745af6d48c0f60a4471",
+          "tier": "worker",
+          "minimumStudio": "0.13.0",
+          "permissions": [
+            "storage:own",
+            "workspace-files:read",
+            "workspace-files:write",
+            "workspace:read"
+          ],
+          "contributes": [
+            {
+              "kind": "doors",
+              "name": "design"
+            },
+            {
+              "kind": "agentContext",
+              "name": "design-system"
+            }
+          ],
+          "name": "Design",
+          "license": "MIT",
+          "repository": "https://github.com/sprintengine/builddog-extensions"
+        }
+      ]
+    }
+  ]
 }
