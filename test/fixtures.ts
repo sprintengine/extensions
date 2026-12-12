@@ -4,7 +4,7 @@
 // Studio reads a `file://` URL's owner.
 
 import { execFileSync } from 'node:child_process'
-import { cpSync, mkdirSync, mkdtempSync, realpathSync, rmSync, writeFileSync } from 'node:fs'
+import { cpSync, mkdirSync, mkdtempSync, readFileSync, realpathSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 
@@ -65,6 +65,11 @@ export function setup() {
     'catalogue.schema.json',
   ])
     cpSync(join(here, file), join(root, file))
+  // The tests start from a catalogue that lists nothing, whatever this
+  // repository lists today.
+  const official = JSON.parse(readFileSync(join(root, 'official.json'), 'utf8'))
+  writeFileSync(join(root, 'official.json'), `${JSON.stringify({ ...official, extensions: [] }, null, 2)}\n`)
+  writeFileSync(join(root, 'release-lock.json'), `${JSON.stringify({ lockVersion: 1, releases: [] }, null, 2)}\n`)
   mkdirSync(join(root, '.sdk'))
   cpSync(join(here, '.sdk', 'catalogue.schema.json'), join(root, '.sdk', 'catalogue.schema.json'))
 
