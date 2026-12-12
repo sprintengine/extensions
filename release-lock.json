@@ -1,4 +1,11 @@
 {
   "lockVersion": 1,
-  "releases": []
+  "releases": [
+    {
+      "id": "sprintengine.design",
+      "version": "1.0.0",
+      "commit": "bbfe783ad5c8b67bad242be4feaf830653fab4e6",
+      "contentHash": "514e5acf187aa673d37c99766cf84e1ddfb725004daf9a4735854f613d64222e"
+    }
+  ]
 }
