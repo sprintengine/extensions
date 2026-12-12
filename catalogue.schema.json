@@ -2,18 +2,18 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://sprintengine.dev/schemas/catalogue.schema.json",
   "type": "object",
-  "title": "SprintEngine Studio extension catalogue",
+  "title": "BuildDog extension catalogue",
   "additionalProperties": false,
   "properties": {
     "$schema": {
       "type": "string",
       "maxLength": 2048,
-      "description": "JSON Schema URL for editor completion. Studio ignores it.",
+      "description": "JSON Schema URL for editor completion. BuildDog ignores it.",
       "x-since": "0.13.0"
     },
     "catalogueVersion": {
       "const": 1,
-      "description": "The catalogue format. Raised only for a change an older Studio cannot ignore.",
+      "description": "The catalogue format. Raised only for a change an older BuildDog cannot ignore.",
       "x-since": "0.13.0"
     },
     "name": {
@@ -50,7 +50,7 @@
             "minLength": 3,
             "maxLength": 104,
             "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*\\.[a-z0-9]+(?:-[a-z0-9]+)*$",
-            "description": "`<publisher>.<id>`: the publisher is the repository owner, lowercased (on a host other than github.com, marked and with the host: `from-gitlab-com-alice`, a form no GitHub owner may take), and the id is the manifest’s `id`. Studio installs under this key.",
+            "description": "`<publisher>.<id>`: the publisher is the repository owner, lowercased (on a host other than github.com, marked and with the host: `from-gitlab-com-alice`, a form no GitHub owner may take), and the id is the manifest’s `id`. BuildDog installs under this key.",
             "x-since": "0.13.0",
             "examples": [
               "acme.notes"
@@ -157,14 +157,14 @@
                   "type": "string",
                   "maxLength": 40,
                   "pattern": "^[0-9a-f]{40}$",
-                  "description": "The full commit Studio checks out for this release. A listed version keeps its commit: a tag moved later never replaces it.",
+                  "description": "The full commit BuildDog checks out for this release. A listed version keeps its commit: a tag moved later never replaces it.",
                   "x-since": "0.13.0"
                 },
                 "contentHash": {
                   "type": "string",
                   "maxLength": 64,
                   "pattern": "^[0-9a-f]{64}$",
-                  "description": "The content identity of the extension’s installed files, as Studio computes it at install (`sprintengine-extension release-entry` prints it). Studio refuses bytes that differ.",
+                  "description": "The content identity of the extension’s installed files, as BuildDog computes it at install (`builddog-extension release-entry` prints it). BuildDog refuses bytes that differ.",
                   "x-since": "0.13.0"
                 },
                 "tier": {
@@ -186,7 +186,7 @@
                   "type": "string",
                   "maxLength": 32,
                   "pattern": "^(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)$",
-                  "description": "The manifest’s `engines.studio` without `>=`. An older Studio lists the extension but does not install this release.",
+                  "description": "The manifest’s `engines.studio` without `>=`. An older BuildDog lists the extension but does not install this release.",
                   "x-since": "0.13.0",
                   "examples": [
                     "0.13.0"
@@ -194,7 +194,7 @@
                 },
                 "permissions": {
                   "type": "array",
-                  "maxItems": 21,
+                  "maxItems": 23,
                   "items": {
                     "type": "string",
                     "maxLength": 64,
@@ -202,10 +202,10 @@
                       "workspace:read",
                       "workspace:operate",
                       "conversation:read",
-                      "backlog:read",
-                      "backlog:operate",
                       "providers:read",
+                      "limits:read",
                       "usage:read",
+                      "pull-requests:read",
                       "workspace-files:read",
                       "workspace-files:write",
                       "storage:own",
@@ -219,10 +219,12 @@
                       "agents:generate",
                       "agents:companion",
                       "github:api",
-                      "tools:contribute"
+                      "tools:contribute",
+                      "terminals:send",
+                      "terminals:read"
                     ]
                   },
-                  "description": "Every permission the release asks for. Studio refuses an install whose manifest asks for different ones.",
+                  "description": "Every permission the release asks for. BuildDog refuses an install whose manifest asks for different ones.",
                   "x-since": "0.13.0",
                   "examples": [
                     [
@@ -250,12 +252,15 @@
                           "settingsSections",
                           "mcpTools",
                           "hooks",
+                          "events",
                           "syntaxes",
+                          "themes",
                           "customEditors",
                           "keybindings",
                           "statusBarItems",
                           "settings",
                           "skills",
+                          "agentContext",
                           "mcpServers",
                           "providers"
                         ],
@@ -281,7 +286,7 @@
                       "name"
                     ]
                   },
-                  "description": "What the release adds, one item per contribution. Studio refuses an install whose manifest adds something else.",
+                  "description": "What the release adds, one item per contribution. BuildDog refuses an install whose manifest adds something else.",
                   "x-since": "0.13.0"
                 },
                 "name": {
@@ -353,7 +358,7 @@
                           "minLength": 1,
                           "maxLength": 512,
                           "pattern": "^(?!/)(?!.*(?:^|/)\\.{1,2}(?:/|$))(?!.*//)[^\\\\:<>\"|?*\\u0000-\\u001f]+",
-                          "description": "The file in the catalogue repository, relative to the folder the catalogue file is in. Studio refuses bytes that differ from `sha256`.",
+                          "description": "The file in the catalogue repository, relative to the folder the catalogue file is in. BuildDog refuses bytes that differ from `sha256`.",
                           "x-since": "0.13.0",
                           "examples": [
                             "images/acme.notes/cover.png"
@@ -395,7 +400,7 @@
                           "minLength": 1,
                           "maxLength": 512,
                           "pattern": "^(?!/)(?!.*(?:^|/)\\.{1,2}(?:/|$))(?!.*//)[^\\\\:<>\"|?*\\u0000-\\u001f]+",
-                          "description": "The file in the catalogue repository, relative to the folder the catalogue file is in. Studio refuses bytes that differ from `sha256`.",
+                          "description": "The file in the catalogue repository, relative to the folder the catalogue file is in. BuildDog refuses bytes that differ from `sha256`.",
                           "x-since": "0.13.0",
                           "examples": [
                             "images/acme.notes/cover.png"
@@ -440,7 +445,7 @@
                             "minLength": 1,
                             "maxLength": 512,
                             "pattern": "^(?!/)(?!.*(?:^|/)\\.{1,2}(?:/|$))(?!.*//)[^\\\\:<>\"|?*\\u0000-\\u001f]+",
-                            "description": "The file in the catalogue repository, relative to the folder the catalogue file is in. Studio refuses bytes that differ from `sha256`.",
+                            "description": "The file in the catalogue repository, relative to the folder the catalogue file is in. BuildDog refuses bytes that differ from `sha256`.",
                             "x-since": "0.13.0",
                             "examples": [
                               "images/acme.notes/cover.png"
@@ -488,7 +493,7 @@
                 "contributes"
               ]
             },
-            "description": "Installable releases, newest first, at most 32. Studio installs the first whose `minimumStudio` it meets, so keep older releases listed when one raises `engines.studio`.",
+            "description": "Installable releases, newest first, at most 32. BuildDog installs the first whose `minimumStudio` it meets, so keep older releases listed when one raises `engines.studio`.",
             "x-since": "0.13.0"
           }
         },
@@ -498,7 +503,7 @@
           "releases"
         ]
       },
-      "description": "Listed extensions, at most 2048. Each `id` appears once; Studio keeps the first. An entry this Studio cannot read is skipped, never fatal.",
+      "description": "Listed extensions, at most 2048. Each `id` appears once; BuildDog keeps the first. An entry this BuildDog cannot read is skipped, never fatal.",
       "x-since": "0.13.0"
     }
   },
