@@ -39,6 +39,125 @@
           "repository": "https://github.com/sprintengine/builddog-extensions"
         }
       ]
+    },
+    {
+      "id": "sprintengine.sprint-engine",
+      "source": {
+        "url": "https://github.com/sprintengine/builddog-extensions.git",
+        "ref": "main",
+        "path": "sprint-engine/extension"
+      },
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "4fcfbc291887d4e0063b623f18e3ca9ebf1ebdf7",
+          "contentHash": "cf592234b5c0373b8148497bf851357e9fe3a472de784a4b31df7bb8c7fdc68d",
+          "tier": "worker",
+          "minimumStudio": "0.13.0",
+          "permissions": [
+            "conversation:own",
+            "limits:read",
+            "pull-requests:read",
+            "storage:own",
+            "tools:contribute",
+            "workspace:read"
+          ],
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "board"
+            },
+            {
+              "kind": "mcpTools",
+              "name": "sprint_list"
+            },
+            {
+              "kind": "mcpTools",
+              "name": "sprint_get"
+            },
+            {
+              "kind": "mcpTools",
+              "name": "sprint_add"
+            },
+            {
+              "kind": "mcpTools",
+              "name": "sprint_take"
+            },
+            {
+              "kind": "mcpTools",
+              "name": "sprint_note"
+            },
+            {
+              "kind": "mcpTools",
+              "name": "sprint_link"
+            },
+            {
+              "kind": "mcpTools",
+              "name": "sprint_review"
+            },
+            {
+              "kind": "skills",
+              "name": "sprint-engine"
+            }
+          ],
+          "name": "Sprint Engine",
+          "license": "MIT",
+          "repository": "https://github.com/sprintengine/builddog-extensions"
+        }
+      ]
+    },
+    {
+      "id": "sprintengine.reviews",
+      "source": {
+        "url": "https://github.com/sprintengine/builddog-extensions.git",
+        "ref": "main",
+        "path": "reviews/extension"
+      },
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "b9afbb475e59183379de1142283f9999a7fe6ec6",
+          "contentHash": "96c44876a3ffab296f3d6053c02c6dad445f7e041e3153a40735abc068759a28",
+          "tier": "worker",
+          "minimumStudio": "0.13.0",
+          "permissions": [
+            "conversation:own",
+            "github:api",
+            "storage:own",
+            "tools:contribute",
+            "workspace:read"
+          ],
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "reviews"
+            },
+            {
+              "kind": "mcpTools",
+              "name": "review_request"
+            },
+            {
+              "kind": "mcpTools",
+              "name": "review_get"
+            },
+            {
+              "kind": "mcpTools",
+              "name": "review_report"
+            },
+            {
+              "kind": "mcpTools",
+              "name": "review_finish"
+            },
+            {
+              "kind": "mcpTools",
+              "name": "review_list"
+            }
+          ],
+          "name": "Reviews",
+          "license": "MIT",
+          "repository": "https://github.com/sprintengine/builddog-extensions"
+        }
+      ]
     }
   ]
 }

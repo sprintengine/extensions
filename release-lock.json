@@ -6,6 +6,18 @@
       "version": "1.0.0",
       "commit": "bbfe783ad5c8b67bad242be4feaf830653fab4e6",
       "contentHash": "514e5acf187aa673d37c99766cf84e1ddfb725004daf9a4735854f613d64222e"
+    },
+    {
+      "id": "sprintengine.sprint-engine",
+      "version": "0.1.0",
+      "commit": "4fcfbc291887d4e0063b623f18e3ca9ebf1ebdf7",
+      "contentHash": "cf592234b5c0373b8148497bf851357e9fe3a472de784a4b31df7bb8c7fdc68d"
+    },
+    {
+      "id": "sprintengine.reviews",
+      "version": "0.1.0",
+      "commit": "b9afbb475e59183379de1142283f9999a7fe6ec6",
+      "contentHash": "96c44876a3ffab296f3d6053c02c6dad445f7e041e3153a40735abc068759a28"
     }
   ]
 }
