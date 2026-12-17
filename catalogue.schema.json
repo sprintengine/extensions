@@ -194,7 +194,7 @@
                 },
                 "permissions": {
                   "type": "array",
-                  "maxItems": 23,
+                  "maxItems": 24,
                   "items": {
                     "type": "string",
                     "maxLength": 64,
@@ -220,6 +220,7 @@
                       "agents:companion",
                       "github:api",
                       "tools:contribute",
+                      "speech:provide",
                       "terminals:send",
                       "terminals:read"
                     ]
@@ -262,6 +263,7 @@
                           "skills",
                           "agentContext",
                           "mcpServers",
+                          "speechProviders",
                           "providers"
                         ],
                         "description": "The contribution point.",

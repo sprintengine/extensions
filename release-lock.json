@@ -18,6 +18,18 @@
       "version": "0.1.0",
       "commit": "b9afbb475e59183379de1142283f9999a7fe6ec6",
       "contentHash": "96c44876a3ffab296f3d6053c02c6dad445f7e041e3153a40735abc068759a28"
+    },
+    {
+      "id": "sprintengine.sprint-engine",
+      "version": "0.2.0",
+      "commit": "3bb4cc719770a327768b460d2c27996ea534d029",
+      "contentHash": "d1a8a84d1ce848d815c399dda273f54338e0c93f3b49841e3aee58bad691a9ca"
+    },
+    {
+      "id": "sprintengine.canvas",
+      "version": "1.0.0",
+      "commit": "3bb4cc719770a327768b460d2c27996ea534d029",
+      "contentHash": "d0a704c372856df0a9bbee4d916ef13c48aad075e71a4d18b37c5af65000e949"
     }
   ]
 }
