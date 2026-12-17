@@ -30,6 +30,24 @@
       "version": "1.0.0",
       "commit": "3bb4cc719770a327768b460d2c27996ea534d029",
       "contentHash": "d0a704c372856df0a9bbee4d916ef13c48aad075e71a4d18b37c5af65000e949"
+    },
+    {
+      "id": "sprintengine.design",
+      "version": "1.1.0",
+      "commit": "7045867abb91388ede49658ac816aed44822aa96",
+      "contentHash": "ce110cf918fd385b49fbf91e5ad04a2cd639cdcd2354c748ae34737e2277cd53"
+    },
+    {
+      "id": "sprintengine.sprint-engine",
+      "version": "0.3.0",
+      "commit": "7045867abb91388ede49658ac816aed44822aa96",
+      "contentHash": "405b07c5e51c760d040b50f2a01ced193fc7d099a71c8a3ed3f5a1c0848cc97c"
+    },
+    {
+      "id": "sprintengine.reviews",
+      "version": "0.2.0",
+      "commit": "7045867abb91388ede49658ac816aed44822aa96",
+      "contentHash": "c7967ae2a9fa3d7629ea3ae4cab3d91f02c972719bbf1f6cb2ec5ea5f969e4f7"
     }
   ]
 }
