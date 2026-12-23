@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/sprintengine/builddog.git",
-  "commit": "672506bd448b674dfe3a95464d3c3ba041da8f0e",
+  "commit": "f6e6f5e827f2e6a781dc881945b891f795eb40b8",
   "path": "packages/extension-sdk",
   "build": {
     "typescript": "7.0.2",

@@ -34,7 +34,7 @@
       "description": "The account that publishes the catalogue.",
       "x-since": "0.13.0",
       "examples": [
-        "sprintengine"
+        "acme"
       ]
     },
     "extensions": {
@@ -194,7 +194,7 @@
                 },
                 "permissions": {
                   "type": "array",
-                  "maxItems": 24,
+                  "maxItems": 25,
                   "items": {
                     "type": "string",
                     "maxLength": 64,
@@ -221,6 +221,7 @@
                       "github:api",
                       "tools:contribute",
                       "speech:provide",
+                      "limits:provide",
                       "terminals:send",
                       "terminals:read"
                     ]
@@ -264,6 +265,7 @@
                           "agentContext",
                           "mcpServers",
                           "speechProviders",
+                          "usageLimitsProviders",
                           "providers"
                         ],
                         "description": "The contribution point.",
