@@ -72,6 +72,30 @@
       "version": "0.3.1",
       "commit": "902f81c78512cc2588af02cc2f83235569b72dc3",
       "contentHash": "6aa80ad261cac1b250bbc55dfdaf3fd7cd6743b6aba17e815c1ed41fd5bd6e50"
+    },
+    {
+      "id": "sprintengine.design",
+      "version": "1.1.2",
+      "commit": "6c2bf873c9b299f69407cef7ea7934dfa0d1244b",
+      "contentHash": "6c186c766d43270f43fd9cd893cd20bf3614bdbb78bbb4e5aa4f010238704eb4"
+    },
+    {
+      "id": "sprintengine.sprint-engine",
+      "version": "0.4.1",
+      "commit": "6c2bf873c9b299f69407cef7ea7934dfa0d1244b",
+      "contentHash": "70ff88e1cbef4722f5df5ab84a2cf930820cc9c7dc096d336107832fe56a969e"
+    },
+    {
+      "id": "sprintengine.reviews",
+      "version": "0.2.2",
+      "commit": "6c2bf873c9b299f69407cef7ea7934dfa0d1244b",
+      "contentHash": "e03d2e2ad369f23d45fbf0577d9ec9c0a3fa049f13c8e25d75edf391ed6338a4"
+    },
+    {
+      "id": "sprintengine.canvas",
+      "version": "1.1.1",
+      "commit": "6c2bf873c9b299f69407cef7ea7934dfa0d1244b",
+      "contentHash": "b4f79e69bb31e4499f9c9973eabbf5f97fd13d53838e5af20943f75f8429104b"
     }
   ]
 }
