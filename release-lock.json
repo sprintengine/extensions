@@ -102,6 +102,12 @@
       "version": "0.2.0",
       "commit": "64ce61ddc361450f44a54430e63fbce2c7dab9e8",
       "contentHash": "e56bfdbff164d52b7b76891c2c626b02223cbd38e51de968bf0f4ff8761d2b2d"
+    },
+    {
+      "id": "sprintengine.intent-graph",
+      "version": "0.1.0",
+      "commit": "15d65b186f266d9e1e7d056cd7cd94c0e3d1e47b",
+      "contentHash": "c0adac089cb5236d6c114c83ad986674ddf33bc8668fef6c13890087e60a9c45"
     }
   ]
 }
