@@ -67,9 +67,17 @@ export function setup() {
     cpSync(join(here, file), join(root, file))
   // The tests start from a catalogue that lists nothing, whatever this
   // repository lists today.
-  const official = JSON.parse(readFileSync(join(root, 'official.json'), 'utf8'))
-  writeFileSync(join(root, 'official.json'), `${JSON.stringify({ ...official, extensions: [] }, null, 2)}\n`)
-  writeFileSync(join(root, 'release-lock.json'), `${JSON.stringify({ lockVersion: 1, releases: [] }, null, 2)}\n`)
+  for (const [file, nothing] of Object.entries({
+    'official.json': { extensions: [] },
+    'community.json': { extensions: [] },
+    'owners.json': { owners: [] },
+    'release-lock.json': { releases: [] },
+    'identities.json': { extensions: {} },
+    'status.json': { repos: {} },
+  })) {
+    const today = JSON.parse(readFileSync(join(root, file), 'utf8'))
+    writeFileSync(join(root, file), `${JSON.stringify({ ...today, ...nothing }, null, 2)}\n`)
+  }
   mkdirSync(join(root, '.sdk'))
   cpSync(join(here, '.sdk', 'catalogue.schema.json'), join(root, '.sdk', 'catalogue.schema.json'))
 
