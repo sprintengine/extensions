@@ -1,4 +1,9 @@
 {
   "ownersVersion": 1,
-  "owners": []
+  "owners": [
+    {
+      "login": "vastitudeai",
+      "id": 372077670
+    }
+  ]
 }

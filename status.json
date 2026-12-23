@@ -1,4 +1,20 @@
 {
   "statusVersion": 1,
-  "repos": {}
+  "repos": {
+    "vastitudeai/tv-ad-skipper": {
+      "repoId": 1508444688,
+      "state": "listed",
+      "extensions": [
+        "vastitudeai.tv-ad-skipper"
+      ],
+      "tags": {
+        "v0.2.0": {
+          "commit": "64ce61ddc361450f44a54430e63fbce2c7dab9e8",
+          "listed": [
+            "vastitudeai.tv-ad-skipper@0.2.0"
+          ]
+        }
+      }
+    }
+  }
 }

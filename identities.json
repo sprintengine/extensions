@@ -1,4 +1,12 @@
 {
   "identitiesVersion": 1,
-  "extensions": {}
+  "extensions": {
+    "vastitudeai.tv-ad-skipper": {
+      "repoId": 1508444688,
+      "ownerId": 372077670,
+      "repository": "vastitudeai/tv-ad-skipper",
+      "path": "extension",
+      "firstSeen": "2026-12-23T09:57:49.259Z"
+    }
+  }
 }

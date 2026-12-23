@@ -96,6 +96,12 @@
       "version": "1.1.1",
       "commit": "6c2bf873c9b299f69407cef7ea7934dfa0d1244b",
       "contentHash": "b4f79e69bb31e4499f9c9973eabbf5f97fd13d53838e5af20943f75f8429104b"
+    },
+    {
+      "id": "vastitudeai.tv-ad-skipper",
+      "version": "0.2.0",
+      "commit": "64ce61ddc361450f44a54430e63fbce2c7dab9e8",
+      "contentHash": "e56bfdbff164d52b7b76891c2c626b02223cbd38e51de968bf0f4ff8761d2b2d"
     }
   ]
 }

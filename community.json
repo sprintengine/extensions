@@ -2,5 +2,50 @@
   "catalogueVersion": 1,
   "name": "Community extensions",
   "owner": "sprintengine",
-  "extensions": []
+  "extensions": [
+    {
+      "id": "vastitudeai.tv-ad-skipper",
+      "source": {
+        "url": "https://github.com/vastitudeai/tv-ad-skipper.git",
+        "ref": "v0.2.0",
+        "path": "extension"
+      },
+      "ownerId": 372077670,
+      "description": "Skips and mutes YouTube ads on your TVs with iSponsorBlockTV, and counts them. It needs a Mac with iSponsorBlockTV installed.",
+      "categories": [
+        "apple-tv",
+        "builddog-extension",
+        "youtube"
+      ],
+      "releases": [
+        {
+          "version": "0.2.0",
+          "commit": "64ce61ddc361450f44a54430e63fbce2c7dab9e8",
+          "contentHash": "e56bfdbff164d52b7b76891c2c626b02223cbd38e51de968bf0f4ff8761d2b2d",
+          "tier": "worker",
+          "minimumStudio": "0.13.0",
+          "permissions": [
+            "storage:own"
+          ],
+          "contributes": [
+            {
+              "kind": "doors",
+              "name": "tv"
+            }
+          ],
+          "name": "TV ad skipper",
+          "license": "MIT",
+          "repository": "https://github.com/vastitudeai/tv-ad-skipper",
+          "updatedAt": "2026-12-23T09:57:49.259Z",
+          "images": {
+            "icon": {
+              "path": "images/vastitudeai.tv-ad-skipper/5896504c392b8b3f.png",
+              "sha256": "5896504c392b8b3f015067729cad696cf21e98f481017934f580ce4ddb0f38c1",
+              "alt": "TV ad skipper icon"
+            }
+          }
+        }
+      ]
+    }
+  ]
 }
