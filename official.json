@@ -816,6 +816,46 @@
           "repository": "https://github.com/sprintengine/builddog-extensions"
         }
       ]
+    },
+    {
+      "id": "sprintengine.intent-graph",
+      "source": {
+        "url": "https://github.com/sprintengine/builddog-extensions.git",
+        "ref": "main",
+        "path": "intent-graph/extension"
+      },
+      "releases": [
+        {
+          "version": "0.1.0",
+          "commit": "15d65b186f266d9e1e7d056cd7cd94c0e3d1e47b",
+          "contentHash": "c0adac089cb5236d6c114c83ad986674ddf33bc8668fef6c13890087e60a9c45",
+          "tier": "worker",
+          "minimumStudio": "0.15.0",
+          "permissions": [
+            "agents:generate",
+            "conversation:read",
+            "settings:own",
+            "storage:own"
+          ],
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "graph"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "settings",
+              "name": "shortTitles"
+            }
+          ],
+          "name": "Intent graph",
+          "license": "MIT",
+          "repository": "https://github.com/sprintengine/builddog-extensions"
+        }
+      ]
     }
   ]
 }
