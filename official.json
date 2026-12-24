@@ -13,6 +13,32 @@
       },
       "releases": [
         {
+          "version": "1.1.3",
+          "commit": "3160089c0fa9a4eba28de80c3ea6b5f567241fd0",
+          "contentHash": "153f564e833da6f20823cd4087cc051ef7eaf75c2c6755aebec093498a6627ef",
+          "tier": "worker",
+          "minimumStudio": "0.13.0",
+          "permissions": [
+            "storage:own",
+            "workspace-files:read",
+            "workspace-files:write",
+            "workspace:read"
+          ],
+          "contributes": [
+            {
+              "kind": "doors",
+              "name": "design"
+            },
+            {
+              "kind": "agentContext",
+              "name": "design-system"
+            }
+          ],
+          "name": "Design",
+          "license": "MIT",
+          "repository": "https://github.com/sprintengine/builddog-extensions"
+        },
+        {
           "version": "1.1.2",
           "commit": "6c2bf873c9b299f69407cef7ea7934dfa0d1244b",
           "contentHash": "6c186c766d43270f43fd9cd893cd20bf3614bdbb78bbb4e5aa4f010238704eb4",
@@ -442,6 +468,57 @@
       },
       "releases": [
         {
+          "version": "0.2.3",
+          "commit": "624bb98bbb5f317cdea393a1f13d31c59fcfe1ac",
+          "contentHash": "e80d125c2b0389ccc21c5e50f3053acae1cdd07f88a35262b577d025032f80f7",
+          "tier": "worker",
+          "minimumStudio": "0.13.0",
+          "permissions": [
+            "conversation:own",
+            "github:api",
+            "storage:own",
+            "tools:contribute",
+            "workspace:read"
+          ],
+          "contributes": [
+            {
+              "kind": "doors",
+              "name": "reviews"
+            },
+            {
+              "kind": "mcpTools",
+              "name": "review_request"
+            },
+            {
+              "kind": "mcpTools",
+              "name": "review_get"
+            },
+            {
+              "kind": "mcpTools",
+              "name": "review_report"
+            },
+            {
+              "kind": "mcpTools",
+              "name": "review_finish"
+            },
+            {
+              "kind": "mcpTools",
+              "name": "review_list"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            }
+          ],
+          "name": "Reviews",
+          "license": "MIT",
+          "repository": "https://github.com/sprintengine/builddog-extensions"
+        },
+        {
           "version": "0.2.2",
           "commit": "6c2bf873c9b299f69407cef7ea7934dfa0d1244b",
           "contentHash": "e03d2e2ad369f23d45fbf0577d9ec9c0a3fa049f13c8e25d75edf391ed6338a4",
@@ -648,6 +725,62 @@
       },
       "releases": [
         {
+          "version": "1.1.2",
+          "commit": "2d9a36fc74882255294f54ec88fb6e2bf350063e",
+          "contentHash": "19987e7d1698c7aefc6159ed91d3159b38733298630b287047bc805dc71d6777",
+          "tier": "worker",
+          "minimumStudio": "0.15.0",
+          "permissions": [
+            "storage:own",
+            "tools:contribute"
+          ],
+          "contributes": [
+            {
+              "kind": "doors",
+              "name": "canvas"
+            },
+            {
+              "kind": "mcpTools",
+              "name": "canvas_list"
+            },
+            {
+              "kind": "mcpTools",
+              "name": "canvas_open"
+            },
+            {
+              "kind": "mcpTools",
+              "name": "canvas_describe"
+            },
+            {
+              "kind": "mcpTools",
+              "name": "canvas_find"
+            },
+            {
+              "kind": "mcpTools",
+              "name": "canvas_edit"
+            },
+            {
+              "kind": "mcpTools",
+              "name": "canvas_layout"
+            },
+            {
+              "kind": "mcpTools",
+              "name": "canvas_import"
+            },
+            {
+              "kind": "mcpTools",
+              "name": "canvas_screenshot"
+            },
+            {
+              "kind": "skills",
+              "name": "canvas"
+            }
+          ],
+          "name": "Canvas",
+          "license": "MIT",
+          "repository": "https://github.com/sprintengine/builddog-extensions"
+        },
+        {
           "version": "1.1.1",
           "commit": "6c2bf873c9b299f69407cef7ea7934dfa0d1244b",
           "contentHash": "b4f79e69bb31e4499f9c9973eabbf5f97fd13d53838e5af20943f75f8429104b",
@@ -825,6 +958,36 @@
         "path": "intent-graph/extension"
       },
       "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "8bd9a66b821506dea9723c1e0dcb85aeac42e55f",
+          "contentHash": "4cd442a3271932a479f896d4328f3aa1b8e9e183543a386d62599533bcebf983",
+          "tier": "worker",
+          "minimumStudio": "0.15.0",
+          "permissions": [
+            "agents:generate",
+            "conversation:read",
+            "settings:own",
+            "storage:own"
+          ],
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "graph"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "settings",
+              "name": "shortTitles"
+            }
+          ],
+          "name": "Intent graph",
+          "license": "MIT",
+          "repository": "https://github.com/sprintengine/builddog-extensions"
+        },
         {
           "version": "0.1.0",
           "commit": "15d65b186f266d9e1e7d056cd7cd94c0e3d1e47b",
